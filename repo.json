@@ -1,0 +1,27 @@
+[
+  {
+    "Author": "Laci Synchroni Team and Contributors",
+    "Name": "Laci Synchroni",
+    "InternalName": "LaciSynchroni",
+    "AssemblyVersion": "2.0.2.1",
+    "Description": "This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/keagdo/client",
+    "Tags": [
+      "customization"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/LaciSynchroni/client/LaciSynchroni/images/icon.png",
+    "Punchline": "Let others see you as you see yourself.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.1/latest.zip",
+    "LastUpdate": 1796526055,
+    "Changelog": "Test build: Zone Sync (zone deny list, duties, PvP), height auto-pause, freeze outgoing data, PlayerSync pair requests and right-click pairing, profile fixes, crash guards."
+  }
+]

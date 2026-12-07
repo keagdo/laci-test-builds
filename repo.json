@@ -4,7 +4,7 @@
     "Name": "Laci Synchroni Allison Edition",
     "InternalName": "LaciSynchroni",
     "AssemblyVersion": "2.0.2.2",
-    "Description": "NOT OFFICIAL LACI. SEMI-PRIVATE TESTING FORK. This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.",
+    "Description": "NOT OFFICIAL LACI. SEMI-PRIVATE TESTING FORK. see here for official: https://raw.githubusercontent.com/LaciSynchroni/repo/main/plogonmaster.json",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/keagdo/client",
     "Tags": [

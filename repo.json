@@ -1,10 +1,10 @@
 [
   {
     "Author": "Laci Synchroni Team and Contributors",
-    "Name": "Laci Synchroni",
+    "Name": "Laci Synchroni Allison Edition",
     "InternalName": "LaciSynchroni",
     "AssemblyVersion": "2.0.2.2",
-    "Description": "This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.",
+    "Description": "NOT OFFICIAL LACI. SEMI-PRIVATE TESTING FORK. This plugin will synchronize your Penumbra mods and current Glamourer state with other paired clients automatically.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/keagdo/client",
     "Tags": [

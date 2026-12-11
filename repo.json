@@ -3,7 +3,7 @@
     "Author": "Laci Synchroni Team and Contributors",
     "Name": "Laci Synchroni Allison Edition",
     "InternalName": "LaciSynchroni",
-    "AssemblyVersion": "2.0.2.4",
+    "AssemblyVersion": "2.0.2.5",
     "Description": "NOT OFFICIAL LACI. SEMI-PRIVATE TESTING FORK. see here for official: https://raw.githubusercontent.com/LaciSynchroni/repo/main/plogonmaster.json",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/keagdo/client",
@@ -18,10 +18,10 @@
     "IconUrl": "https://raw.githubusercontent.com/LaciSynchroni/client/LaciSynchroni/images/icon.png",
     "Punchline": "Let others see you as you see yourself.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.4/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.4/latest.zip",
-    "DownloadLinkTesting": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.4/latest.zip",
-    "LastUpdate": 1796943260,
-    "Changelog": "Test build: syncshells broadcast by nearby players (Lightless and PlayerSync) in their own folder, joinable, with a per-server on/off setting; accepting a PlayerSync syncshell invite shows its suggested permissions first; Lightless and PlayerSync profiles display properly, and editing your own profile keeps PlayerSync fields (445-character limit); fixed losing a server's syncshells after a quick disconnect/reconnect, pairs not fully loading after zoning when an apply was interrupted, and profile windows erroring on unknown syncshells; less per-frame overhead (framework update, resource loading); review fixes across the earlier features."
+    "DownloadLinkInstall": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.5/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.5/latest.zip",
+    "DownloadLinkTesting": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.5/latest.zip",
+    "LastUpdate": 1796950845,
+    "Changelog": "Test build: same as 2.0.2.4, plus temporary in-game checks under Settings > Debug (records test results and every Laci warning/error per session, to help with testing). syncshells broadcast by nearby players (Lightless and PlayerSync) in their own folder, joinable, with a per-server on/off setting; accepting a PlayerSync syncshell invite shows its suggested permissions first; Lightless and PlayerSync profiles display properly, and editing your own profile keeps PlayerSync fields (445-character limit); fixed losing a server's syncshells after a quick disconnect/reconnect, pairs not fully loading after zoning when an apply was interrupted, and profile windows erroring on unknown syncshells; less per-frame overhead (framework update, resource loading); review fixes across the earlier features."
   }
 ]

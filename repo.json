@@ -3,7 +3,7 @@
     "Author": "Laci Synchroni Team and Contributors",
     "Name": "Laci Synchroni Allison Edition",
     "InternalName": "LaciSynchroni",
-    "AssemblyVersion": "2.0.2.6",
+    "AssemblyVersion": "2.0.2.7",
     "Description": "NOT OFFICIAL LACI. SEMI-PRIVATE TESTING FORK. see here for official: https://raw.githubusercontent.com/LaciSynchroni/repo/main/plogonmaster.json",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/keagdo/client",
@@ -18,10 +18,10 @@
     "IconUrl": "https://raw.githubusercontent.com/LaciSynchroni/client/LaciSynchroni/images/icon.png",
     "Punchline": "Let others see you as you see yourself.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.6/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.6/latest.zip",
-    "DownloadLinkTesting": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.6/latest.zip",
-    "LastUpdate": 1797114630,
-    "Changelog": "Test build: when one server stops syncing a player (they go offline or get paused there), another server you share them with now applies their look instead of leaving them vanilla; the right-click Send pair request no longer shows on a server where you already have a direct pair with that player (one-sided too, like Lightless); in-game checks: fixed four checks that reported false failures and added checks for the two fixes above; plus everything from 2.0.2.5."
+    "DownloadLinkInstall": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.7/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.7/latest.zip",
+    "DownloadLinkTesting": "https://github.com/keagdo/laci-test-builds/releases/download/v2.0.2.7/latest.zip",
+    "LastUpdate": 1797479267,
+    "Changelog": "Test build: a player no longer reloads the first time they change only their title, heels, Moodles or pet names after coming into view; visiting another world or changing instance now counts as a zone switch; Zone Sync has a join delay setting (5-30 s); \"Allow for\" can be set to any length; dynamic limits react to average FPS instead of one slow second, wait longer when the same players keep flipping, and skip players still loading; the hover target arrow clears at once when that player leaves; Lightless location/Intoner messages no longer fill the log with errors; in-game checks: new check for the reload fix, more detail for open problems; plus everything from 2.0.2.6."
   }
 ]
